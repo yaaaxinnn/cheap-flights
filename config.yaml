@@ -1,0 +1,95 @@
+# 便宜機票追蹤設定檔
+# 想增減航點，直接改下面的清單就好。機場代碼用三碼IATA代碼。
+# 改完存檔、推上GitHub，下一次排程就會用新設定。
+
+# 出發城市代碼。TPE是台北的城市代碼，會同時查桃園(TPE)和松山(TSA)出發的票。
+origin_city: TPE
+
+# 查未來幾個月出發的票
+months_ahead: 6
+
+# 行程天數範圍，含出發和回程當天，例如3天2夜算3天
+min_trip_days: 3
+max_trip_days: 7
+
+# 價格幣別。程式會先用新台幣查，若API不支援新台幣，會自動改用美元查再換算。
+currency: twd
+fallback_currency: usd
+fallback_rate: 32.0   # 抓不到即時匯率時，1美元換多少新台幣
+
+# 通知條件（兩者符合一個就通知）
+alert:
+  # 比該航線近30天平均低多少比例就通知（0.2 = 兩成）
+  below_average_ratio: 0.2
+  # 要累積幾天的價格紀錄，才開始用「比平均便宜」這個條件
+  min_history_days: 30
+  # 每條航線每次最多通知幾筆
+  max_per_route: 3
+  # 每次執行最多通知幾筆（避免洗版）
+  max_per_run: 20
+
+# 各國固定門檻（含稅來回，新台幣），低於就通知
+price_caps:
+  日本: 6000
+  韓國: 6000
+  泰國: 5000
+  越南: 5000
+  菲律賓: 5000
+
+# 目的地機場。以2026年12月桃園、松山的直飛航點整理，航點會變動，請自行增刪。
+destinations:
+  日本:
+    NRT: 東京成田
+    HND: 東京羽田
+    KIX: 大阪關西
+    UKB: 神戶
+    NGO: 名古屋
+    FUK: 福岡
+    CTS: 札幌新千歲
+    OKA: 沖繩那霸
+    SDJ: 仙台
+    KMJ: 熊本
+    KOJ: 鹿兒島
+    HIJ: 廣島
+    OKJ: 岡山
+    TAK: 高松
+    MYJ: 松山（愛媛）
+    KCZ: 高知
+    KMQ: 小松
+    TOY: 富山
+    KIJ: 新潟
+    IBR: 茨城
+    FKS: 福島
+    HNA: 花卷
+    AXT: 秋田
+    AOJ: 青森
+    HKD: 函館
+    AKJ: 旭川
+    YGJ: 米子
+    OIT: 大分
+    KMI: 宮崎
+    HSG: 佐賀
+    KKJ: 北九州
+    ISG: 石垣
+    SHI: 宮古下地島
+  韓國:
+    ICN: 首爾仁川
+    GMP: 首爾金浦
+    PUS: 釜山
+    CJU: 濟州
+    TAE: 大邱
+    CJJ: 清州
+  泰國:
+    BKK: 曼谷蘇凡納布
+    DMK: 曼谷廊曼
+    CNX: 清邁
+    HKT: 普吉島
+  越南:
+    SGN: 胡志明市
+    HAN: 河內
+    DAD: 峴港
+    PQC: 富國島
+  菲律賓:
+    MNL: 馬尼拉
+    CEB: 宿霧
+    CRK: 克拉克

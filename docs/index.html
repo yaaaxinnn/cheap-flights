@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>便宜機票追蹤</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>便宜機票追蹤</h1>
+    <p class="sub">台北（桃園、松山）出發，日本、韓國、泰國、越南、菲律賓來回含稅最低價</p>
+    <p class="meta" id="updated">讀取中…</p>
+  </header>
+
+  <section class="controls">
+    <label>國家
+      <select id="country"><option value="">全部</option></select>
+    </label>
+    <label>出發
+      <select id="origin">
+        <option value="">全部</option>
+        <option value="TPE">桃園</option>
+        <option value="TSA">松山</option>
+      </select>
+    </label>
+    <label class="check"><input type="checkbox" id="dealsOnly"> 只看低於門檻</label>
+  </section>
+
+  <main>
+    <div id="list" class="list"></div>
+    <aside id="detail" class="detail hidden">
+      <button id="close" class="close" aria-label="關閉">×</button>
+      <h2 id="detailTitle"></h2>
+      <p class="meta" id="detailMeta"></p>
+      <div class="chart-box"><canvas id="chart"></canvas></div>
+      <h3>目前最便宜的日期</h3>
+      <table class="offers">
+        <thead><tr><th>出發</th><th>回程</th><th>天數</th><th>航空</th><th>價格</th><th></th></tr></thead>
+        <tbody id="offers"></tbody>
+      </table>
+    </aside>
+  </main>
+
+  <footer>
+    價格來自Aviasales其他旅客近7天內的搜尋快取，不是即時票價，訂票前請到航空公司官網再確認一次。
+  </footer>
+</body>
+</html>
