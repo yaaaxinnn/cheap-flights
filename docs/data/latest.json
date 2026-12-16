@@ -128,9 +128,9 @@
      "depart_date": "2027-04-01",
      "destination": "MNL",
      "flight_number": "311",
-     "link": "/search/TPE0104MNL04041?t=5J18065493001806558300000150TPEMNL18068817001806890400000145MNLTPE_2c66be95f93834a72890b7c430d057e0_11773&search_date=16122026&expected_price_uuid=01a27d3d-79b8-8030-ee40-da6ceaadc1cb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=tRhbvTd3IZRdFnli18Hp9A&expected_price_source=share&expected_price_currency=twd&expected_price=4703",
+     "link": "/search/TPE0104MNL04041?t=5J18065493001806558300000150TPEMNL18068817001806890400000145MNLTPE_2c66be95f93834a72890b7c430d057e0_11773&search_date=16122026&expected_price_uuid=01a27d3d-79b8-8030-ee40-da6ceaadc1cb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=tRhbvTd3IZRdFnli18Hp9A&expected_price_source=share&expected_price_currency=twd&expected_price=4698",
      "origin": "TPE",
-     "price": 4703,
+     "price": 4698,
      "return_date": "2027-04-04",
      "return_transfers": 0,
      "transfers": 0,
@@ -1410,9 +1410,9 @@
      "depart_date": "2027-02-21",
      "destination": "KMJ",
      "flight_number": "846",
-     "link": "/search/TPE2102KMJ26021?t=JX18031950001803206100000125TPEKMJ18036423001803648300000160KMJTPE_e230c9d88b7044166162578d516bf1b4_24972&search_date=16122026&expected_price_uuid=01a27c44-7324-8040-2eba-8c1a4486b82d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=wND1VZhHLzXUK6uqFnoLYg&expected_price_source=share&expected_price_currency=twd&expected_price=9978",
+     "link": "/search/TPE2102KMJ26021?t=JX18031950001803206100000125TPEKMJ18036423001803648300000160KMJTPE_e230c9d88b7044166162578d516bf1b4_24972&search_date=16122026&expected_price_uuid=01a27c44-7324-8040-2eba-8c1a4486b82d&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=wND1VZhHLzXUK6uqFnoLYg&expected_price_source=share&expected_price_currency=twd&expected_price=9966",
      "origin": "TPE",
-     "price": 9978,
+     "price": 9966,
      "return_date": "2027-02-26",
      "return_transfers": 0,
      "transfers": 0,
@@ -1729,9 +1729,9 @@
      "depart_date": "2027-05-12",
      "destination": "KMQ",
      "flight_number": "852",
-     "link": "/search/TPE1205KMQ17051?t=NH18101286001810157700000425TSAHNDKMQ18105393001810569000000555KMQHNDTSA_57ff5c59ccc1f292419235d2505917b1_40443&search_date=16122026&expected_price_uuid=01a27c6d-8a7b-8040-670e-f6b3e7c7b3f6&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Wq045IeZwX4ahE62l6RsrQ&expected_price_source=share&expected_price_currency=twd&expected_price=16159",
+     "link": "/search/TPE1205KMQ17051?t=NH18101286001810157700000425TSAHNDKMQ18105393001810569000000555KMQHNDTSA_57ff5c59ccc1f292419235d2505917b1_40443&search_date=16122026&expected_price_uuid=01a27c6d-8a7b-8040-670e-f6b3e7c7b3f6&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Wq045IeZwX4ahE62l6RsrQ&expected_price_source=share&expected_price_currency=twd&expected_price=16140",
      "origin": "TSA",
-     "price": 16159,
+     "price": 16140,
      "return_date": "2027-05-17",
      "return_transfers": 1,
      "transfers": 1,
@@ -2085,5 +2085,5 @@
    "route": "TPE-YGJ"
   }
  ],
- "updated_at": "2026-12-16T13:04+08:00"
+ "updated_at": "2026-12-16T14:08+08:00"
 }
