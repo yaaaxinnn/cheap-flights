@@ -303,6 +303,19 @@
     },
     {
      "airline": "7C",
+     "depart_date": "2027-01-09",
+     "destination": "PUS",
+     "flight_number": "6164",
+     "link": "/search/TPE0901PUS15011?t=7C17994630001799475000000140TPEPUS18000504001800057000000170PUSTPE_e16a62c4dc57a927637818d7e0c5c711_15541&search_date=25122026&expected_price_uuid=01a2ae8d-05cf-8031-2e21-9d7ca39faf27&static_fare_key=TY%7CP1_JW%7CH1%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=EYVVrtWgSzV6jQY_-Sq18g&expected_price_source=share&expected_price_currency=twd&expected_price=6254",
+     "origin": "TPE",
+     "price": 6254,
+     "return_date": "2027-01-15",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 7
+    },
+    {
+     "airline": "7C",
      "depart_date": "2026-12-30",
      "destination": "PUS",
      "flight_number": "6164",
@@ -336,19 +349,6 @@
      "origin": "TPE",
      "price": 7800,
      "return_date": "2027-03-04",
-     "return_transfers": 0,
-     "transfers": 0,
-     "trip_days": 5
-    },
-    {
-     "airline": "IT",
-     "depart_date": "2027-04-24",
-     "destination": "PUS",
-     "flight_number": "606",
-     "link": "/search/TPE2404PUS28041?t=KE18085848001808596500000135TPEPUS18089028001808908200000150PUSTPE_174fcc06c9e4b4f61ebe4d607897685d_21111&search_date=19122026&expected_price_uuid=01a28f11-3c53-8040-60e8-db7ef2484e2a&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=dfI_exrlknZf-PjQ-iUKNg&expected_price_source=share&expected_price_currency=twd&expected_price=8401",
-     "origin": "TPE",
-     "price": 8401,
-     "return_date": "2027-04-28",
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 5
@@ -1300,6 +1300,19 @@
    "cheapest": [
     {
      "airline": "IT",
+     "depart_date": "2027-01-31",
+     "destination": "OKJ",
+     "flight_number": "214",
+     "link": "/search/TPE3101OKJ06021?t=IT18013938001801406100000145TPEOKJ18019275001801935000000185OKJTPE_17b6807c38a54e19ce5600fcf4d50a48_30177&search_date=25122026&expected_price_uuid=01a2ae75-f071-8040-2941-e8d1eb0bcab6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uBOHQwnPRVLik5VxBomtxA&expected_price_source=share&expected_price_currency=twd&expected_price=12144",
+     "origin": "TPE",
+     "price": 12144,
+     "return_date": "2027-02-06",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 7
+    },
+    {
+     "airline": "IT",
      "depart_date": "2027-04-07",
      "destination": "OKJ",
      "flight_number": "214",
@@ -1697,5 +1710,5 @@
    "route": "TPE-YGJ"
   }
  ],
- "updated_at": "2026-12-26T01:49+08:00"
+ "updated_at": "2026-12-26T03:02+08:00"
 }
