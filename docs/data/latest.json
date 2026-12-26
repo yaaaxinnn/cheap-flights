@@ -115,9 +115,9 @@
      "depart_date": "2027-05-11",
      "destination": "OKA",
      "flight_number": "930",
-     "link": "/search/TPE1105OKA17051?t=MM18100587001810068600000105TPEOKA18105414001810543500000095OKATPE_44b19d026492827ff455c49da7184dac_13613&search_date=25122026&expected_price_uuid=01a2ad87-b87a-8040-aa78-1427c20bf620&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qbVSD4xnpoDaFGgSAG5mGA&expected_price_source=share&expected_price_currency=twd&expected_price=5478",
+     "link": "/search/TPE1105OKA17051?t=MM18100587001810068600000105TPEOKA18105414001810543500000095OKATPE_44b19d026492827ff455c49da7184dac_13171&search_date=26122026&expected_price_uuid=01a2b033-e254-8040-24b3-1f6bcf08b98c&static_fare_key=TY%7CP1_JW%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qbVSD4xnpoDaFGgSAG5mGA&expected_price_source=share&expected_price_currency=twd&expected_price=5313",
      "origin": "TPE",
-     "price": 5478,
+     "price": 5313,
      "return_date": "2027-05-17",
      "return_transfers": 0,
      "transfers": 0,
@@ -225,19 +225,6 @@
      "trip_days": 5
     },
     {
-     "airline": "TR",
-     "depart_date": "2027-03-10",
-     "destination": "ICN",
-     "flight_number": "872",
-     "link": "/search/TPE1003ICN12031?t=IT18047022001804714800000150TPEICN18048114001804817700000165ICNTPE_2fd4c7b70385fbcad8c05e5281ce179f_16230&search_date=18122026&expected_price_uuid=01a28b89-bd08-8040-6c20-3386d443711e&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qoGd41Jj_otCQxZrhO9fkA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=6455",
-     "origin": "TPE",
-     "price": 6455,
-     "return_date": "2027-03-12",
-     "return_transfers": 0,
-     "transfers": 0,
-     "trip_days": 3
-    },
-    {
      "airline": "IT",
      "depart_date": "2027-05-12",
      "destination": "ICN",
@@ -275,6 +262,19 @@
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 7
+    },
+    {
+     "airline": "TR",
+     "depart_date": "2027-03-26",
+     "destination": "ICN",
+     "flight_number": "872",
+     "link": "/search/TPE2603ICN28031?t=TR18060846001806097200000150TPEICN18062748001806280500000155ICNTPE_29ac838acc0c4ba5157674953b1e7eff_17960&search_date=24122026&expected_price_uuid=01a2a6f2-c73a-8040-ab29-2c7a02360eb5&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5zqvVP5GJqRLdImimJq3Rg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=7161",
+     "origin": "TPE",
+     "price": 7161,
+     "return_date": "2027-03-28",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 3
     }
    ],
    "country": "韓國",
@@ -841,19 +841,6 @@
     },
     {
      "airline": "TW",
-     "depart_date": "2027-03-10",
-     "destination": "GMP",
-     "flight_number": "668",
-     "link": "/search/TPE1003GMP12031?t=TW18046875001804699800000145TSAGMP18048498001804856700000175GMPTSA_c71e575f9eade4734206a92ab550cde4_23221&search_date=18122026&expected_price_uuid=01a28b89-bd08-8040-6c20-3386d443711e&static_fare_key=TY%7CP1_JW%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=vf6Gl7pFLqHM4tC--wDkwA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9235",
-     "origin": "TSA",
-     "price": 9235,
-     "return_date": "2027-03-12",
-     "return_transfers": 0,
-     "transfers": 0,
-     "trip_days": 3
-    },
-    {
-     "airline": "TW",
      "depart_date": "2027-03-26",
      "destination": "GMP",
      "flight_number": "668",
@@ -861,6 +848,19 @@
      "origin": "TSA",
      "price": 9471,
      "return_date": "2027-03-28",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 3
+    },
+    {
+     "airline": "TW",
+     "depart_date": "2027-04-07",
+     "destination": "GMP",
+     "flight_number": "668",
+     "link": "/search/TPE0704GMP09041?t=TW18071064001807118700000145TSAGMP18072696001807275600000160GMPTSA_d5126f6a103cfa6ef02f46d2ad639b24_24803&search_date=20122026&expected_price_uuid=01a29394-c647-8040-a489-bf47e27cb90d&static_fare_key=TY%7CP1_JW%7CH0%7CL1_1_15%7CCH0%7CR0%7CTBC1&itinerary_key=n4k_b2Fij001NXNi_vQ5pA&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=9837",
+     "origin": "TSA",
+     "price": 9837,
+     "return_date": "2027-04-09",
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 3
@@ -889,6 +889,19 @@
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 6
+    },
+    {
+     "airline": "MM",
+     "depart_date": "2027-04-13",
+     "destination": "KIX",
+     "flight_number": "028",
+     "link": "/search/TPE1304KIX16041?t=MM18076401001807653600000165TPEKIX18078618001807869300000185KIXTPE_115c233a6c5e16938ed7a37959212be9_20255&search_date=25122026&expected_price_uuid=01a2aec4-f0ea-8040-ac61-be0c8dfbc9f3&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5jaBnK_w4RDdi6NFgAj8Tw&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8151",
+     "origin": "TPE",
+     "price": 8151,
+     "return_date": "2027-04-16",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 4
     },
     {
      "airline": "AK",
@@ -928,19 +941,6 @@
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 6
-    },
-    {
-     "airline": "MM",
-     "depart_date": "2027-03-04",
-     "destination": "KIX",
-     "flight_number": "028",
-     "link": "/search/TPE0403KIX08031?t=IT18041862001804198800000150TPEKIX18045054001804513800000200KIXTPE_573694da62fc11a0de1577af9c1ceae3_21787&search_date=20122026&expected_price_uuid=01a29436-0aa7-8040-2fe4-639dfc689597&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9s5KTOOvycj7XjsFKOTt0Q&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=8640",
-     "origin": "TPE",
-     "price": 8641,
-     "return_date": "2027-03-08",
-     "return_transfers": 0,
-     "transfers": 0,
-     "trip_days": 5
     }
    ],
    "country": "日本",
@@ -1338,6 +1338,19 @@
    "cheapest": [
     {
      "airline": "BR",
+     "depart_date": "2027-04-13",
+     "destination": "UKB",
+     "flight_number": "176",
+     "link": "/search/TPE1304UKB16041?t=BR18076260001807639200000160TPEUKB18078732001807880100000175UKBTPE_e7067a53a34aa42026afcb93ebeb0bfa_34195&search_date=25122026&expected_price_uuid=01a2aec4-f0ea-8040-ac61-be0c8dfbc9f3&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=mrCl3dq_8A4diqm6KhIHhg&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=13761",
+     "origin": "TPE",
+     "price": 13761,
+     "return_date": "2027-04-16",
+     "return_transfers": 0,
+     "transfers": 0,
+     "trip_days": 4
+    },
+    {
+     "airline": "BR",
      "depart_date": "2027-01-15",
      "destination": "UKB",
      "flight_number": "134",
@@ -1384,19 +1397,6 @@
      "origin": "TPE",
      "price": 14127,
      "return_date": "2027-02-25",
-     "return_transfers": 0,
-     "transfers": 0,
-     "trip_days": 6
-    },
-    {
-     "airline": "BR",
-     "depart_date": "2027-03-04",
-     "destination": "UKB",
-     "flight_number": "176",
-     "link": "/search/TPE0403UKB09031?t=BR18041706001804183200000150TPEUKB18046188001804626900000195UKBTPE_68fa2ddaaf2cd4456d3f268065e830f2_35213&search_date=25122026&expected_price_uuid=01a2ac2a-b55d-8040-2ccc-f209031d0b55&static_fare_key=TY%7CP0%7CH0%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=F8PJNy5voAZgV6J0Ug0o1w&origin_airports=1&destination_airports=0&expected_price_source=share&expected_price_currency=twd&expected_price=14170",
-     "origin": "TPE",
-     "price": 14170,
-     "return_date": "2027-03-09",
      "return_transfers": 0,
      "transfers": 0,
      "trip_days": 6
@@ -1710,5 +1710,5 @@
    "route": "TPE-YGJ"
   }
  ],
- "updated_at": "2026-12-26T03:02+08:00"
+ "updated_at": "2026-12-26T11:05+08:00"
 }
