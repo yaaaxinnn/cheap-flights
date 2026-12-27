@@ -379,6 +379,19 @@
    "cap": 5000,
    "cheapest": [
     {
+     "airline": "9G",
+     "depart_date": "2027-03-05",
+     "destination": "SGN",
+     "flight_number": "511",
+     "link": "/search/TPE0503SGN09031?t=9G18042675001804322700000980TPEPQCSGN18045804001804608000000400SGNPQCTPE_8f75bfe420990795de2547a46e53ec4b_15700&search_date=27122026&expected_price_uuid=01a2b8b5-6639-8030-2fee-d94088f8175f&static_fare_key=TY%7CP1%7CH0%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=JUadKKZd57FiTE6_SsqpyA&expected_price_source=share&expected_price_currency=twd&expected_price=6336",
+     "origin": "TPE",
+     "price": 6336,
+     "return_date": "2027-03-09",
+     "return_transfers": 1,
+     "transfers": 1,
+     "trip_days": 5
+    },
+    {
      "airline": "VJ",
      "depart_date": "2027-03-22",
      "destination": "SGN",
@@ -427,19 +440,6 @@
      "price": 7289,
      "return_date": "2027-06-04",
      "return_transfers": 0,
-     "transfers": 1,
-     "trip_days": 4
-    },
-    {
-     "airline": "TR",
-     "depart_date": "2027-02-18",
-     "destination": "SGN",
-     "flight_number": "875",
-     "link": "/search/TPE1802SGN21021?t=TR18029094001802969700001065TPESINSGN18032007001803294000001495SGNSINTPE_e1c3dddff87b88b5947b6a1d728a0bf7_20197&search_date=23122026&expected_price_uuid=01a2a46b-ec25-8040-60b1-31f437fe346d&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LtOfOjLc95_agWjH00Ca7Q&expected_price_source=share&expected_price_currency=twd&expected_price=8062",
-     "origin": "TPE",
-     "price": 8062,
-     "return_date": "2027-02-21",
-     "return_transfers": 1,
      "transfers": 1,
      "trip_days": 4
     }
@@ -1695,5 +1695,5 @@
    "route": "TPE-YGJ"
   }
  ],
- "updated_at": "2026-12-28T01:24+08:00"
+ "updated_at": "2026-12-28T02:15+08:00"
 }
