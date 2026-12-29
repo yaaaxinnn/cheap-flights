@@ -896,9 +896,9 @@
      "depart_date": "2026-12-31",
      "destination": "BKK",
      "flight_number": "469",
-     "link": "/search/TPE3112BKK06011?t=CX17987559001798812300001000TPEHKGBKK17992206001799246100000365BKKHKGTPE_0546e5dacc5d61db21d93017f7994979_23769&search_date=29122026&expected_price_uuid=01a2bf33-200d-8040-a5b5-923f751ef0ed&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=mDXmyCwFk1F0TBjR0c8_OQ&expected_price_source=share&expected_price_currency=twd&expected_price=9592",
+     "link": "/search/TPE3112BKK06011?t=CX17987559001798812300001000TPEHKGBKK17992206001799246100000365BKKHKGTPE_0546e5dacc5d61db21d93017f7994979_23769&search_date=29122026&expected_price_uuid=01a2bf33-200d-8040-a5b5-923f751ef0ed&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=mDXmyCwFk1F0TBjR0c8_OQ&expected_price_source=share&expected_price_currency=twd&expected_price=9593",
      "origin": "TPE",
-     "price": 9592,
+     "price": 9593,
      "return_date": "2027-01-06",
      "return_transfers": 1,
      "transfers": 1,
@@ -922,9 +922,9 @@
      "depart_date": "2026-12-31",
      "destination": "BKK",
      "flight_number": "469",
-     "link": "/search/TPE3112BKK03011?t=FD17987559001798799700000790TPEHKGBKK17989623001798979400000225DMKTPE_48fa1a8e3eaefd20efdb0dce8749f550_25083&search_date=29122026&expected_price_uuid=01a2bfac-224d-8040-29f6-ce6046126ceb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v9yIdZa6GT5ugdFmjLWUEw&expected_price_source=share&expected_price_currency=twd&expected_price=10128",
+     "link": "/search/TPE3112BKK03011?t=FD17987559001798799700000790TPEHKGBKK17989623001798979400000225DMKTPE_48fa1a8e3eaefd20efdb0dce8749f550_25083&search_date=29122026&expected_price_uuid=01a2bfac-224d-8040-29f6-ce6046126ceb&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=v9yIdZa6GT5ugdFmjLWUEw&expected_price_source=share&expected_price_currency=twd&expected_price=10129",
      "origin": "TPE",
-     "price": 10128,
+     "price": 10129,
      "return_date": "2027-01-03",
      "return_transfers": 0,
      "transfers": 1,
@@ -1682,5 +1682,5 @@
    "route": "TPE-YGJ"
   }
  ],
- "updated_at": "2026-12-29T12:40+08:00"
+ "updated_at": "2026-12-29T15:41+08:00"
 }
